@@ -7,7 +7,7 @@
     "downloads": 18509,
     "stable": 18190,
     "prerelease": 319,
-    "excluded": 159815
+    "excluded": 159828
   },
   "platforms": {
     "Windows": 15906,
@@ -15,6 +15,11 @@
     "Linux": 1583
   },
   "releases": [
+    {
+      "tag": "v0.7.5",
+      "prerelease": false,
+      "downloads": 0
+    },
     {
       "tag": "v0.7.4",
       "prerelease": false,
@@ -252,6 +257,41 @@
     }
   ],
   "assets": [
+    {
+      "release": "v0.7.5",
+      "name": "ScriptPlayerPlus-0.7.5-arm64-mac.dmg",
+      "downloads": 0
+    },
+    {
+      "release": "v0.7.5",
+      "name": "ScriptPlayerPlus-0.7.5-arm64-mac.zip",
+      "downloads": 0
+    },
+    {
+      "release": "v0.7.5",
+      "name": "ScriptPlayerPlus-0.7.5-linux-amd64.deb",
+      "downloads": 0
+    },
+    {
+      "release": "v0.7.5",
+      "name": "ScriptPlayerPlus-0.7.5-linux-x64.tar.gz",
+      "downloads": 0
+    },
+    {
+      "release": "v0.7.5",
+      "name": "ScriptPlayerPlus-0.7.5-linux-x86_64.AppImage",
+      "downloads": 0
+    },
+    {
+      "release": "v0.7.5",
+      "name": "ScriptPlayerPlus-Setup-0.7.5.exe",
+      "downloads": 0
+    },
+    {
+      "release": "v0.7.5",
+      "name": "ScriptPlayerPlus-v0.7.5-win-x64.zip",
+      "downloads": 0
+    },
     {
       "release": "v0.7.4",
       "name": "ScriptPlayerPlus-0.7.4-arm64-mac.dmg",

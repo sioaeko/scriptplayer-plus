@@ -4,26 +4,26 @@
   "packagePattern": "^ScriptPlayerPlus[-.].*\\.(exe|zip|dmg|deb|AppImage|tar\\.gz)$",
   "excluded": "Update manifests, blockmaps, hotfix metadata, checksums, documentation and media.",
   "totals": {
-    "downloads": 18933,
-    "stable": 18614,
+    "downloads": 18988,
+    "stable": 18669,
     "prerelease": 319,
-    "excluded": 162549
+    "excluded": 163066
   },
   "platforms": {
-    "Windows": 16288,
+    "Windows": 16334,
     "macOS": 1037,
-    "Linux": 1608
+    "Linux": 1617
   },
   "releases": [
     {
       "tag": "v0.7.5",
       "prerelease": false,
-      "downloads": 415
+      "downloads": 467
     },
     {
       "tag": "v0.7.4",
       "prerelease": false,
-      "downloads": 1290
+      "downloads": 1291
     },
     {
       "tag": "v0.7.3",
@@ -48,7 +48,7 @@
     {
       "tag": "v0.7.0",
       "prerelease": false,
-      "downloads": 1300
+      "downloads": 1302
     },
     {
       "tag": "v0.6.3",
@@ -270,27 +270,27 @@
     {
       "release": "v0.7.5",
       "name": "ScriptPlayerPlus-0.7.5-linux-amd64.deb",
-      "downloads": 1
+      "downloads": 5
     },
     {
       "release": "v0.7.5",
       "name": "ScriptPlayerPlus-0.7.5-linux-x64.tar.gz",
-      "downloads": 7
+      "downloads": 8
     },
     {
       "release": "v0.7.5",
       "name": "ScriptPlayerPlus-0.7.5-linux-x86_64.AppImage",
-      "downloads": 16
+      "downloads": 20
     },
     {
       "release": "v0.7.5",
       "name": "ScriptPlayerPlus-Setup-0.7.5.exe",
-      "downloads": 343
+      "downloads": 383
     },
     {
       "release": "v0.7.5",
       "name": "ScriptPlayerPlus-v0.7.5-win-x64.zip",
-      "downloads": 32
+      "downloads": 35
     },
     {
       "release": "v0.7.4",
@@ -320,7 +320,7 @@
     {
       "release": "v0.7.4",
       "name": "ScriptPlayerPlus-Setup-0.7.4.exe",
-      "downloads": 943
+      "downloads": 944
     },
     {
       "release": "v0.7.4",
@@ -465,12 +465,12 @@
     {
       "release": "v0.7.0",
       "name": "ScriptPlayerPlus-Setup-0.7.0.exe",
-      "downloads": 873
+      "downloads": 874
     },
     {
       "release": "v0.7.0",
       "name": "ScriptPlayerPlus-v0.7.0-win-x64.zip",
-      "downloads": 242
+      "downloads": 243
     },
     {
       "release": "v0.6.3",

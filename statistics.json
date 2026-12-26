@@ -4,26 +4,26 @@
   "packagePattern": "^ScriptPlayerPlus[-.].*\\.(exe|zip|dmg|deb|AppImage|tar\\.gz)$",
   "excluded": "Update manifests, blockmaps, hotfix metadata, checksums, documentation and media.",
   "totals": {
-    "downloads": 19338,
-    "stable": 19019,
+    "downloads": 19357,
+    "stable": 19038,
     "prerelease": 319,
-    "excluded": 168404
+    "excluded": 168682
   },
   "platforms": {
-    "Windows": 16632,
-    "macOS": 1056,
-    "Linux": 1650
+    "Windows": 16649,
+    "macOS": 1057,
+    "Linux": 1651
   },
   "releases": [
     {
       "tag": "v0.7.5",
       "prerelease": false,
-      "downloads": 796
+      "downloads": 813
     },
     {
       "tag": "v0.7.4",
       "prerelease": false,
-      "downloads": 1299
+      "downloads": 1300
     },
     {
       "tag": "v0.7.3",
@@ -48,7 +48,7 @@
     {
       "tag": "v0.7.0",
       "prerelease": false,
-      "downloads": 1306
+      "downloads": 1307
     },
     {
       "tag": "v0.6.3",
@@ -260,7 +260,7 @@
     {
       "release": "v0.7.5",
       "name": "ScriptPlayerPlus-0.7.5-arm64-mac.dmg",
-      "downloads": 27
+      "downloads": 28
     },
     {
       "release": "v0.7.5",
@@ -280,17 +280,17 @@
     {
       "release": "v0.7.5",
       "name": "ScriptPlayerPlus-0.7.5-linux-x86_64.AppImage",
-      "downloads": 43
+      "downloads": 44
     },
     {
       "release": "v0.7.5",
       "name": "ScriptPlayerPlus-Setup-0.7.5.exe",
-      "downloads": 624
+      "downloads": 637
     },
     {
       "release": "v0.7.5",
       "name": "ScriptPlayerPlus-v0.7.5-win-x64.zip",
-      "downloads": 80
+      "downloads": 82
     },
     {
       "release": "v0.7.4",
@@ -325,7 +325,7 @@
     {
       "release": "v0.7.4",
       "name": "ScriptPlayerPlus-v0.7.4-win-x64.zip",
-      "downloads": 172
+      "downloads": 173
     },
     {
       "release": "v0.7.3",
@@ -465,7 +465,7 @@
     {
       "release": "v0.7.0",
       "name": "ScriptPlayerPlus-Setup-0.7.0.exe",
-      "downloads": 876
+      "downloads": 877
     },
     {
       "release": "v0.7.0",

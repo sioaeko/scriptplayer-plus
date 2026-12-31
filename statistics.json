@@ -4,13 +4,13 @@
   "packagePattern": "^ScriptPlayerPlus[-.].*\\.(exe|zip|dmg|deb|AppImage|tar\\.gz)$",
   "excluded": "Update manifests, blockmaps, hotfix metadata, checksums, documentation and media.",
   "totals": {
-    "downloads": 19594,
-    "stable": 19275,
+    "downloads": 19608,
+    "stable": 19289,
     "prerelease": 319,
-    "excluded": 173936
+    "excluded": 174325
   },
   "platforms": {
-    "Windows": 16836,
+    "Windows": 16850,
     "macOS": 1076,
     "Linux": 1682
   },
@@ -18,7 +18,7 @@
     {
       "tag": "v0.7.5",
       "prerelease": false,
-      "downloads": 1028
+      "downloads": 1041
     },
     {
       "tag": "v0.7.4",
@@ -173,7 +173,7 @@
     {
       "tag": "v0.1.7",
       "prerelease": false,
-      "downloads": 269
+      "downloads": 270
     },
     {
       "tag": "v0.1.7-exp.3",
@@ -285,12 +285,12 @@
     {
       "release": "v0.7.5",
       "name": "ScriptPlayerPlus-Setup-0.7.5.exe",
-      "downloads": 773
+      "downloads": 781
     },
     {
       "release": "v0.7.5",
       "name": "ScriptPlayerPlus-v0.7.5-win-x64.zip",
-      "downloads": 117
+      "downloads": 122
     },
     {
       "release": "v0.7.4",
@@ -1185,7 +1185,7 @@
     {
       "release": "v0.1.7",
       "name": "ScriptPlayerPlus-v0.1.7-win-x64.zip",
-      "downloads": 227
+      "downloads": 228
     },
     {
       "release": "v0.1.7-exp.3",
